@@ -23,15 +23,6 @@ function AppContent() {
         <ImageSlideshow />
         <CTA />
       </main>
-      <script
-        async
-        src="https://proovpulse.fastbraeen.workers.dev/embed.js"
-        data-gallery="f25c86e4-0b10-4e44-bb09-3f9a065db447"
-        data-columns="3"
-        data-limit="6"
-        data-theme="light"
-        data-heading="true"
-      />
       <Footer />
       <OrderModal isOpen={isOpen} onClose={close} />
     </>
